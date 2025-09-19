@@ -1,0 +1,124 @@
+© UGV 2025
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        /* Basic styles for a late 2000s/early 2010s look */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            -webkit-border-radius: 10px;
+            -moz-border-radius: 10px;
+            border-radius: 10px;
+        }
+        h1 {
+            font-family: 'Georgia', serif;
+            color: #444;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        /* 2010s button styles (using gradients, rounded corners, and shadows) */
+        .my-button {
+            display: inline-block;
+            margin: 5px;
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #fff;
+            text-shadow: 1px 1px 1px #000;
+            background-color: #00FF04;
+            background-image: -webkit-linear-gradient(top, #007bff, #0056b3);
+            background-image: -moz-linear-gradient(top, #007bff, #0056b3);
+            background-image: -ms-linear-gradient(top, #007bff, #0056b3);
+            background-image: -o-linear-gradient(top, #007bff, #0056b3);
+            background-image: linear-gradient(top, #007bff, #0056b3);
+            border: 1px solid #0056b3;
+            -webkit-border-radius: 5px;
+            -moz-border-radius: 5px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            text-decoration: none; /* For links */
+            cursor: pointer;
+        }
+        .my-button:hover {
+            background-image: -webkit-linear-gradient(top, #0056b3, #004085);
+            background-image: -moz-linear-gradient(top, #0056b3, #004085);
+            background-image: -ms-linear-gradient(top, #0056b3, #004085);
+            background-image: -o-linear-gradient(top, #0056b3, #004085);
+            background-image: linear-gradient(top, #0056b3, #004085);
+        }
+        .my-button:active {
+            background-image: -webkit-linear-gradient(top, #004085, #0056b3);
+            background-image: -moz-linear-gradient(top, #004085, #0056b3);
+            background-image: -ms-linear-gradient(top, #004085, #0056b3);
+            background-image: -o-linear-gradient(top, #004085, #0056b3);
+            background-image: linear-gradient(top, #004085, #0056b3);
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .my-button-download {
+            background-color: #28a745;
+            background-image: -webkit-linear-gradient(top, #28a745, #1e7e34);
+            background-image: -moz-linear-gradient(top, #28a745, #1e7e34);
+            background-image: -ms-linear-gradient(top, #28a745, #1e7e34);
+            background-image: -o-linear-gradient(top, #28a745, #1e7e34);
+            background-image: linear-gradient(top, #28a745, #1e7e34);
+            border-color: #1e7e34;
+        }
+        .my-button-download:hover {
+            background-image: -webkit-linear-gradient(top, #1e7e34, #155724);
+            background-image: -moz-linear-gradient(top, #1e7e34, #155724);
+            background-image: -ms-linear-gradient(top, #1e7e34, #155724);
+            background-image: -o-linear-gradient(top, #1e7e34, #155724);
+            background-image: linear-gradient(top, #1e7e34, #155724);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>UnblockedGamesVault VER.1</h1>
+        <p>UPDATE: 7 Games were added when released.</p>
+
+        <a href="https://reading-old.q13x.com/" class="my-button">Minecraft 1.5.2</a>
+        <a href="https://ruff.svennis.ro/" class="my-button">Space</a>
+        <a href="https://writingessayepicguide.lol/en_US/" class="my-button">Nebula</a>
+        <a href="https://helpmath.piconet.ro/" class="my-button">Vapor</a>
+        <a href="https://openprocessing.org/sketch/2704961" class="my-button">Nintendo DS Emulator</a>
+        <a href="https://openprocessing.org/sketch/2621272" class="my-button">CHROME EXPLOIT</a>
+        <a href="https://openprocessing.org/sketch/2706651" class="my-button">Nintendo Wii Emulator</a>
+
+        <button class="my-button my-button-download" onclick="downloadPage()">Download the system if the links dont work here</button>
+    </div>
+
+    <script>
+        function downloadPage() {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'index.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+
+</body>
+</html>
